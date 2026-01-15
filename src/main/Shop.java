@@ -92,7 +92,8 @@ public class Shop {
      * show current total cash
      */
     private void showCash() {
-        System.out.println("Dinero actual: ");
+        System.out.println("Dinero actual: "+cash);
+         
     }
 
     /**
@@ -230,6 +231,7 @@ public class Shop {
             System.out.println("No se pueden a\u00f1adir mas productos, se ha alcanzado el maximo de " + inventory.length);
             return;
         }
+        
         inventory[numberProducts] = product;
         numberProducts++;
     }

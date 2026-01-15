@@ -20,7 +20,7 @@ public class Product {
 		this.stock = stock;
 		totalProducts++;
 	}
-
+        
 	public int getId() {
 		return id;
 	}
